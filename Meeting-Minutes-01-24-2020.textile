@@ -1,0 +1,19 @@
+Time: 6:15 p.m. - 8:04 p.m. 
+
+Discussion:
+
+* Discussed Stakeholders in CharityBox 
+->Interactor: Donators
+->Indirect: Organizations
+* Discussed Categories and the Implementation within the Website
+->Security, Privacy, Usability, Reliability, Availability, and Performance 
+* Identified functional requirements from our list of requirements
+* Added new non-functional requirements
+->The system must be 99.99% operational 99.9 % of the calendar year during its first year of operation
+->The system will not disclose any personal information
+->User should receive a verification email with more than 85% accuracy
+->The user should only have access to functionalities that are allowed to them
+->The user should receive search results with more than 88.5% accuracy 
+* Divided tasks for SRS form completion between the members
+->Evan, Tyler, and Farah: 5 function requirements
+->Maliha: 5 non-functional requirements
