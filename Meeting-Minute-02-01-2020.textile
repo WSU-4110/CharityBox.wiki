@@ -1,0 +1,10 @@
+Time: 2:30 p.m. - 4:29 p.m.
+
+Discussion:
+* Discussed: Overview of UML (Part 1)
+* Team worked on the UML document/drawing 
+* Assigned tasks to each member for Part 2 & Part 3 of Assignment 3
+->Farah: Contact Us & Feedback Form
+->Tyler: Organizations & A-Z bar 
+->Evan: Login & Donation History
+->Maliha: Form & Email Verification 
