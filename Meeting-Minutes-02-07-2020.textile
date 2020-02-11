@@ -1,0 +1,13 @@
+Time: 4:37 p.m. - 5:36 p.m.
+
+SPRINT PLANNING MEETING
+
+* Sprint Goal: Define 2 features in the home page (Maliha & Farah)
+* Discussed code for home page
+-> Skeleton of Home page
+* Planning to push file into git
+* Feature Goals: 
+->Slideshow (Maliha & Farah)
+-> Nav bar (Farah)
+-> Footer (Maliha)
+-> Icon for categories (Maliha & Farah)
