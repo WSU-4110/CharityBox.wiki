@@ -1,0 +1,14 @@
+Time: 9:25 p.m. - 10:07 p.m. 
+
+SPRINT PLANNING MEETING
+
+* Team reviewed and revised Sprint and Product Backlog
+* Discuss layout ideas 
+-> Donation Button: necessary?
+->Rectangle boxes for categories
+-> Hover function for organizations 
+   Contains a summary of the organization and their purpose 
+* Discussed organization names for the organizations page 
+* Discussed timeline for completion of Sprint 1 for both sub-teams
+-> Sprint 1 should be completed by Tuesday morning
+   If necessary, last minute revisions and presentation overview can be done before Thursday
