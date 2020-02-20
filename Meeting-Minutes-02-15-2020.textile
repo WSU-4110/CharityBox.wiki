@@ -1,0 +1,22 @@
+Date: 6:20 p.m. - 6:55 p.m.
+
+SCRUM MEETING
+
+Discussion:
+
+Progress so far:
+* What did you do yesterday?
+->Tyler: Formatting the organization boxes for the organization page (3 x 3) 
+->Farah: Worked on the footer and social media icons
+->Maliha: Work on slideshow with HTML, CSS, and JavaScript 
+->Evan: Worked on setting up the layout of the organization page and aligning the organization boxes
+* What will you do today?
+->Evan: Insert organization boxes into website
+->Tyler: Formatting the layout in organizations page
+->Farah: Link the social media 
+->Maliha: Work on slideshow with HTML and CSS
+* Is there anything in your way?
+->Tyler: There’s nothing in the way
+->Farah: There’s nothing in the way
+->Maliha: There’s nothing in the way
+->Evan: There's nothing in the way
