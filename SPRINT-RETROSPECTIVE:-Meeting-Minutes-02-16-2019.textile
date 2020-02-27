@@ -12,13 +12,13 @@
 ->Hover/ Popup 
 ->Email Verification page 
 ->Organization Summary
-->Lists each organization
-->A-Z scroll bar 
+  - Lists each organization
+  - A-Z scroll bar 
 ->About
-->Charity Box
-->Organization Summary
-->Lists each organization
-->A-Z scroll bar 
+  - Charity Box
+  - Organization Summary
+     ->Lists each organization
+     ->A-Z scroll bar 
 ->FAQ
 ->Login 
 * EVAN WANTS TO DO THIS:
