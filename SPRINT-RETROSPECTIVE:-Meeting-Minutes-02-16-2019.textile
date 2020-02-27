@@ -1,3 +1,6 @@
+Participants: Maliha, Farah, Tyler, Evan 
+
+
 * WHAT NEEDS TO BE DONE:
 ->Find one consistent layout and design for the website
 * RESPONSIVE WEBSITE
