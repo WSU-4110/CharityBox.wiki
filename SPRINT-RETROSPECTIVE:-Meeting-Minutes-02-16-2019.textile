@@ -1,0 +1,29 @@
+* WHAT NEEDS TO BE DONE:
+->Find one consistent layout and design for the website
+* RESPONSIVE WEBSITE
+->Need to center our boxes for categories and organizations page
+->Make footer responsive 
+->Need template for the rest of the pages
+->Can then move on towards more of the backend
+->Forms: make the not filled out fields show that they should be required 
+* Pages that need to be done:
+->6 categories pages
+->6 organization pages
+->Hover/ Popup 
+->Email Verification page 
+->Organization Summary
+->Lists each organization
+->A-Z scroll bar 
+->About
+->Charity Box
+->Organization Summary
+->Lists each organization
+->A-Z scroll bar 
+->FAQ
+->Login 
+* EVAN WANTS TO DO THIS:
+->Custom images for the slideshow
+->Logo
+* BACKEND
+->Login with firebase
+
