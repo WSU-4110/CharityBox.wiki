@@ -1,6 +1,7 @@
 Time: 9:15 a.m. - 1:30 p.m.
 Participants: Maliha, Farah, Evan, Tyler
 
+Discussion:
 * Merged Tylers files with master 
 * Attempted to resolve merging conflicts in Maliha’s branch 
 ->Decided to delete Maliha’s branch and make a new branch and sync it with master
