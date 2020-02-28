@@ -1,7 +1,6 @@
 Time: 9:25 p.m. - 10:07 p.m. 
 Participants: Maliha, Farah, Evan, Tyler
 
-SPRINT PLANNING MEETING
 
 * Team reviewed and revised Sprint and Product Backlog
 * Discuss layout ideas 
