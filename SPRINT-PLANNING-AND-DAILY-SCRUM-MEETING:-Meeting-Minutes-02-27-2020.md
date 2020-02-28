@@ -14,7 +14,7 @@ Discussion:
 ->Farah: FAQ page
 
   
-# Scrum Meeting:
+## Scrum Meeting:
 * What did you do yesterday?
 ->Farah: I worked on the email php verification file
 ->Tyler: Reviewed templates 
