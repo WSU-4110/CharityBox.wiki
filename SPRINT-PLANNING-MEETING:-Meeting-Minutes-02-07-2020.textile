@@ -1,8 +1,7 @@
 Time: 4:37 p.m. - 5:36 p.m.
 Participants: Maliha, Farah, Evan, Tyler
 
-SPRINT PLANNING MEETING
-
+Discussion: 
 * Sprint Goal: Define 2 features in the home page (Maliha & Farah)
 * Discussed code for home page
 -> Skeleton of Home page
