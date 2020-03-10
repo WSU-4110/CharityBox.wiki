@@ -1,0 +1,19 @@
+Time: 6:00 p.m. - 6:15 p.m.
+Participants: Maliha, Farah, Evan, Tyler
+
+Discussion:
+* What did you do yesterday?
+->Farah: I worked on the organizations page
+->Tyler: Reviewed templates 
+->Evan: Reviewed backend structure 
+->Maliha: Made format for the templates 
+* What will you do today?
+->Farah: I will continue working on the organizations pages
+->Tyler: Revise the template more
+->Evan: Begin more work on backend structure and implementation
+->Maliha: I will begin the organization page 
+* What obstacles are in your way?
+->Farah: Nothing is in my way
+->Evan: Nothing is in my way
+->Tyler: Nothing is in my way
+->Maliha: Nothing is in my way
