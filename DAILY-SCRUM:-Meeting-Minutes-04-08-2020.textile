@@ -1,0 +1,18 @@
+Time: 6:40 p.m. - 6:55 p.m. 
+Participants: Maliha, Farah, Tyler, Evan 
+* What did you do yesterday?
+->Tyler:  Worked on Donation Counter
+->Farah: Worked on Email Confirmation/Validation 
+->Maliha: Worked on Organization Sign Up Form
+->Evan: Worked on backend through Java and MYSQL
+* What will you do today?
+->Evan: Work on backend 
+->Tyler: Continue working on Donation Counter 
+->Farah: Work on Organization Summary
+->Maliha: Work on Search Bar 
+* Is there anything in your way?
+->Tyler: There’s nothing in the way
+->Farah: There’s nothing in the way
+->Maliha: There’s nothing in the way
+->Evan: There's nothing in the way
+
