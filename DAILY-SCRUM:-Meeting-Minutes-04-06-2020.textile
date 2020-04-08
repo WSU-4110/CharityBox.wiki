@@ -11,7 +11,7 @@ Maliha: Worked on Organization Sign-Up Form
 Farah: Continue working on backend 
 Tyler: Continue to work on Donation Counter
 Evan: Continue working on the backend , implementing and using MYSQL
-Maliha: Continue working on Organization Sign up form
+Maliha: Continue working on Organization Sign-Up form
 
 * What obstacles are in your way?
 Farah: Nothing is in my way
