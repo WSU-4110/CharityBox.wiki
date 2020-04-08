@@ -15,7 +15,7 @@ Participants: Maliha, Farah, Tyler, Evan
 * Tasks needed to be done by each person
 -> Maliha:
   - Organization Summary Page
-  - Lists of organizations should be sent by each person
+     -> Lists of organizations should be sent by each person
   - Search feature
   - Organization Sign Up Form
 -> Evan:
