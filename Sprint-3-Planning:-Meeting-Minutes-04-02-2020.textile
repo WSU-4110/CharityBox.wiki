@@ -13,16 +13,16 @@ Participants: Maliha, Farah, Tyler, Evan
 * Time frame 
 ->Try to backend done by the 9th and frontend done by 16th 
 * Tasks needed to be done by each person
-Maliha:
-->Organization Summary Page
-->Lists of organizations should be sent by each person
-->Search feature
-->Organization Sign Up Form
-* Evan:
-->Will figure out which server to use for backend 
-* Farah:
-->Email verification
-->Will figure out which server to use for backend 
-* Tyler:
-->Donation Counter
-->More tasks will be assigned once update is received from Farah and Evan about what language to use for backend 
+-> Maliha:
+  - Organization Summary Page
+  - Lists of organizations should be sent by each person
+  - Search feature
+  - Organization Sign Up Form
+-> Evan:
+  - Will figure out which server to use for backend 
+-> Farah:
+  - Email verification
+  - Will figure out which server to use for backend 
+-> Tyler:
+   - Donation Counter
+   - More tasks will be assigned once update is received from Farah and Evan about what language to use for backend 
