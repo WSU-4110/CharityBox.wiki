@@ -1,6 +1,7 @@
 Time: 5:30 p.m. - 6:10 p.m.
 Participants: Maliha, Farah, Evan, Tyler
 
+Discussion: 
 * What did you do yesterday?
 Farah: I worked on the backend with PHP, specifically Email Verification. 
 Tyler: Donation Counter
