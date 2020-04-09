@@ -1,6 +1,7 @@
 Time: 6:56 p.m. - 7:27 p.m.
 Participants: Maliha, Farah, Tyler, Evan. 
 
+Discussion:
 * WHAT NEEDS TO BE FIXED
 -> Need to index page
 -> Footer
