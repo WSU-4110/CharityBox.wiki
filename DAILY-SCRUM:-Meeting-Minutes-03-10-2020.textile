@@ -1,0 +1,22 @@
+Time: 6:15 p.m. - 6:40 p.m.
+Participants: Maliha, Farah, Evan, Tyler
+
+Discussion:
+* What did you do yesterday?
+->Farah: I worked on the organizations page
+->Tyler: News Page
+->Evan: More work towards backend
+->Maliha: 3 pages (template pages - clothing, started school supplies)
+
+* What will you do today?
+->Farah: I will continue working on the organizations pages
+->Tyler: Continue to work on news page
+->Evan: Continue working on the backend , implementing and using Firebase
+->Maliha: Finish school supplies org page, finish clothing org page
+
+* What obstacles are in your way?
+->Farah: Nothing is in my way
+->Evan: Nothing is in my way
+->Tyler: Nothing is in my way
+->Maliha: Nothing is in my way
+
