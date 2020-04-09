@@ -1,5 +1,7 @@
 Time: 6:40 p.m. - 6:55 p.m. 
 Participants: Maliha, Farah, Tyler, Evan 
+
+Discussion:
 * What did you do yesterday?
 ->Tyler:  Worked on Donation Counter
 ->Farah: Worked on Email Confirmation/Validation 
