@@ -6,3 +6,21 @@ Discussion:
 * Discussed using Microsoft Teams to complete Sprint 2 presentation
 ->Successfully integrated Skype into our team collaborative meetings
 * Decided on emailing for further clarification regarding assignment 5
+
+* What did you do yesterday?
+->Maliha: Worked on part for Sprint 2 
+->Farah: Worked on part for Sprint 2 
+->Evan: Worked on part for Sprint 2 
+->Tyler: Worked on part for Sprint 2 
+
+* What will you do today?
+->Maliha: Continue working on part for Sprint 2 
+->Farah: Continue working on part for Sprint 2 
+->Evan: Continue working on part for Sprint 2 
+->Tyler: Continue working on part for Sprint 2 
+
+* What obstacles are in your way?
+->Maliha: Nothing is in my way. 
+->Farah: Nothing is in my way. 
+->Evan: Nothing is in my way. 
+->Tyler: Nothing is in my way.
