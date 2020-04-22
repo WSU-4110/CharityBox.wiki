@@ -1,0 +1,21 @@
+Time: 7:00 p.m. – 7:20 p.m.
+Participants: Maliha, Farah, Tyler, Evan
+
+Discussion:
+* What did you do yesterday?
+->Maliha: Worked on Donation and Organization Pages 
+->Farah: Worked on Backend with PHP
+->Evan: Worked on Backend with Java 
+->Tyler: Continue working on Donation and Organization pages 
+
+* What will you do today?
+->Maliha: Continue working on Donation and Organization pages 
+->Farah: Continue working on Backend with PHP
+->Evan: Continue working on Backend with Java 
+->Tyler: Continue working on Donation and Organization pages 
+
+* What obstacles are in your way?
+->Maliha: Nothing is in my way. 
+->Farah: Nothing is in my way. 
+->Evan: Nothing is in my way. 
+->Tyler: Nothing is in my way.
