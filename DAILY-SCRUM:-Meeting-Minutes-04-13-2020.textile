@@ -6,3 +6,21 @@ Discussion:
 - Evan is going to connect backend to website 
 - Suggestion for Organization Summary Page
 - Donation counter should be done by next meeting
+
+* What did you do yesterday?
+->Maliha: Work on Donation Pages 
+->Farah: Worked on backend with PHP 
+->Evan: Worked on backend with Java
+->Tyler: Worked on News Page and About us Page 
+
+* What will you do today?
+->Maliha: Continue working on Donation pages 
+->Farah: Start working on Organization Summary page 
+->Evan: Continue working on backend with Java 
+->Tyler: Continue working on News Page and About us Page 
+
+* What obstacles are in your way?
+->Maliha: Nothing is in my way. 
+->Farah: Nothing is in my way. 
+->Evan: Nothing is in my way. 
+->Tyler: Nothing is in my way.
