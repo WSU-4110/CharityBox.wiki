@@ -1,0 +1,21 @@
+Time: 5:50 p.m. – 6:46 p.m.
+Participants: Maliha, Farah, Tyler, Evan
+
+Discussion:
+* What did you do yesterday?
+->Maliha: Assigning Tasks for Sprint 3 
+->Farah: Assigning Tasks for Sprint 3 
+->Evan: Assigning Tasks for Sprint 3 
+->Tyler: Assigning Tasks for Sprint 3 
+
+* What will you do today?
+->Maliha: Continue working on Donation and Organization pages 
+->Farah: Work on Backend with PHP
+->Evan: Work on Backend with Java 
+->Tyler: Continue working on Donation and Organization pages 
+
+* What obstacles are in your way?
+->Maliha: Nothing is in my way. 
+->Farah: Nothing is in my way. 
+->Evan: Nothing is in my way. 
+->Tyler: Nothing is in my way.
