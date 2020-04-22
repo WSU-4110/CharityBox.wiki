@@ -1,7 +1,6 @@
 Time: 2:30 p.m. - 4:29 p.m.
 Participants: Farah, Tyler, Evan, Maliha
 
-
 Discussion:
 * Discussed: Overview of UML (Part 1)
 * Team worked on the UML document/drawing 
@@ -10,3 +9,22 @@ Discussion:
 ->Tyler: Organizations & A-Z bar 
 ->Evan: Login & Donation History
 ->Maliha: Form & Email Verification 
+
+What did you do yesterday?
+Maliha: Went over assignment and features of the project. 
+Farah: Went over assignment and features of the project. 
+Evan: Went over assignment and features of the project. 
+Tyler: Went over assignment and features of the project. 
+
+What will you do today?
+*Switched tasks*
+Maliha: Feedback and Contact Form 
+Farah: Email Verification 
+Evan: Login and Donation History 
+Tyler: Organizations History  
+
+What obstacles are in your way?
+Maliha: Nothing is in my way. 
+Farah: Nothing is in my way. 
+Evan: Nothing is in my way. 
+Tyler: Nothing is in my way. 
