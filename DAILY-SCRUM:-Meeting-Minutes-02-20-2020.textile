@@ -18,3 +18,21 @@ Discussion:
 ->Index properties 
 * Link pages 
 
+* What did you do yesterday?
+->Maliha: Push Sprint 1 features into Master 
+->Farah: Push Sprint 1 features into Master
+->Evan: Push Sprint 1 features into Master 
+->Tyler: Push Sprint 1 features into Master 
+
+* What will you do today?
+->Maliha: Rehearse for presentation 
+->Farah: Rehearse for presentation 
+->Evan: Rehearse for presentation 
+->Tyler: Rehearse for presentation 
+
+* What obstacles are in your way?
+->Maliha: Nothing is in my way. 
+->Farah: Nothing is in my way. 
+->Evan: Nothing is in my way. 
+->Tyler: Nothing is in my way.
+
