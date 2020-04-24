@@ -31,3 +31,10 @@ Discussion:
 * BACKEND
 ->Login with firebase
 
+* What did we do well?
+→Slideshow
+->Navigation 
+→Communication was good
+* What should we change?
+→Footer
+->Assigning more tasks for Sprint 2
