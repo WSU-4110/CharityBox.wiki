@@ -10,7 +10,6 @@ Discussion:
 * What should we change?
 →Footer
 ->Assigning more tasks for Sprint 2
----
 
 * WHAT NEEDS TO BE DONE:
 ->Find one consistent layout and design for the website
