@@ -39,4 +39,7 @@ Discussion:
 ->Logo
 * BACKEND
 ->Login with firebase
-
+-> Communication was good
+->Focused on the front end of website.
+What should we change?
+→ Assigning more tasks to each individual to be more efficient.
