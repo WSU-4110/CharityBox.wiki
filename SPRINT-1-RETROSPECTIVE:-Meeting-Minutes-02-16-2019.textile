@@ -2,6 +2,16 @@ Time: 5:30 p.m. - 6:30 p.m.
 Participants: Maliha, Farah, Tyler, Evan 
 
 Discussion:
+
+* What did we do well?
+→Slideshow
+->Navigation 
+→Communication was good
+* What should we change?
+→Footer
+->Assigning more tasks for Sprint 2
+---
+
 * WHAT NEEDS TO BE DONE:
 ->Find one consistent layout and design for the website
 * RESPONSIVE WEBSITE
@@ -31,10 +41,3 @@ Discussion:
 * BACKEND
 ->Login with firebase
 
-* What did we do well?
-→Slideshow
-->Navigation 
-→Communication was good
-* What should we change?
-→Footer
-->Assigning more tasks for Sprint 2
